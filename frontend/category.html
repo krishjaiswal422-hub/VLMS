@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse by Category - VLMS</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav id="navbar" class="navbar"></nav>
+
+  <main class="container">
+    <header class="page-header">
+      <div>
+        <h1>Browse Videos by Category</h1>
+        <p class="auth-subtitle" style="margin:0;">Select a category to view available videos without reloading the page.</p>
+      </div>
+    </header>
+
+    <section id="categoryTabs" class="category-tabs" aria-label="Video Categories"></section>
+
+    <div id="categoryMessage" class="alert hidden" role="alert"></div>
+    <section id="categoryVideos" class="video-grid"></section>
+  </main>
+
+  <footer id="footer" class="site-footer"></footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/category.js"></script>
+</body>
+</html>

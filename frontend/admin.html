@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Videos (Admin) - VLMS</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav id="navbar" class="navbar"></nav>
+
+  <main class="container">
+    <header class="page-header">
+      <div>
+        <h1>Video Management (Administrator)</h1>
+        <p class="auth-subtitle" style="margin:0;">View all stored videos, add/update/delete video records, and manage categories.</p>
+      </div>
+    </header>
+
+    <!-- Category Management Panel -->
+    <section class="panel">
+      <h2 style="margin-top:0; font-size:1.2rem;">Manage Categories</h2>
+      <div id="categoryAdminMessage" class="alert hidden" role="alert"></div>
+
+      <form id="categoryForm" class="inline-form" style="margin-bottom:1rem;" novalidate>
+        <input type="hidden" id="editingCategoryId" value="" />
+        <div style="flex:1; min-width:220px;">
+          <input type="text" id="categoryNameInput" placeholder="Enter category name (e.g. Documentary)" required />
+        </div>
+        <button type="submit" id="saveCategoryBtn" class="btn btn-primary">Add Category</button>
+        <button type="button" id="cancelCategoryEditBtn" class="btn btn-secondary hidden">Cancel</button>
+      </form>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Category Name</th>
+              <th>Videos</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="categoriesTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Add / Update Video Panel -->
+    <section class="panel">
+      <h2 id="videoFormHeading" style="margin-top:0; font-size:1.2rem;">Add New Video</h2>
+      <div id="videoFormMessage" class="alert hidden" role="alert"></div>
+
+      <form id="videoForm" novalidate>
+        <input type="hidden" id="editingVideoId" value="" />
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="videoTitle">Title *</label>
+            <input type="text" id="videoTitle" placeholder="Video title" required />
+          </div>
+
+          <div class="form-group">
+            <label for="videoCategory">Category *</label>
+            <select id="videoCategory" required>
+              <option value="">Select Category</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="videoGenre">Genre *</label>
+            <input type="text" id="videoGenre" placeholder="e.g. Documentary, Sci-Fi" required />
+          </div>
+
+          <div class="form-group">
+            <label for="videoLanguage">Language *</label>
+            <input type="text" id="videoLanguage" placeholder="e.g. English" required />
+          </div>
+
+          <div class="form-group">
+            <label for="videoDirector">Director *</label>
+            <input type="text" id="videoDirector" placeholder="Director name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="videoYear">Release Year *</label>
+            <input type="text" id="videoYear" placeholder="e.g. 2024" required />
+          </div>
+
+          <div class="form-group">
+            <label for="videoDuration">Duration (MM:SS or HH:MM:SS) *</label>
+            <input type="text" id="videoDuration" placeholder="e.g. 15:30" required />
+          </div>
+
+          <div class="form-group">
+            <label for="videoFileInput">Upload Video File (Browse from Computer)</label>
+            <input type="file" id="videoFileInput" accept="video/*,.mp4,.webm,.ogg,.ogv" />
+          </div>
+
+          <div class="form-group">
+            <label for="thumbnailFileInput">Upload Thumbnail Image (Browse from Computer)</label>
+            <input type="file" id="thumbnailFileInput" accept="image/*" />
+          </div>
+
+          <div class="form-group">
+            <label for="videoThumbnail">Thumbnail Path (Optional)</label>
+            <input type="text" id="videoThumbnail" value="/uploads/thumbnails/default.svg" placeholder="/uploads/thumbnails/default.svg" />
+          </div>
+
+          <div class="form-group">
+            <label for="videoFilePath">Video File Path (Optional)</label>
+            <input type="text" id="videoFilePath" placeholder="/uploads/videos/sample-edu.mp4 (auto-filled on upload)" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="videoDescription">Description *</label>
+          <textarea id="videoDescription" rows="3" placeholder="Brief summary of the video" required></textarea>
+        </div>
+
+        <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+          <button type="submit" id="saveVideoBtn" class="btn btn-primary">Add Video</button>
+          <button type="button" id="deleteEditingVideoBtn" class="btn btn-danger hidden">Delete Video</button>
+          <button type="button" id="cancelVideoEditBtn" class="btn btn-secondary hidden">Cancel Edit</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- All Stored Videos Table -->
+    <section class="panel">
+      <div class="page-header" style="margin-bottom:1rem;">
+        <h2 style="margin:0; font-size:1.2rem;">All Stored Videos</h2>
+        <span id="videoCountBadge" class="category-chip">0 Videos</span>
+      </div>
+
+      <div id="videoListMessage" class="alert hidden" role="alert"></div>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Title &amp; File Path</th>
+              <th>Category</th>
+              <th>Genre</th>
+              <th>Language</th>
+              <th>Director</th>
+              <th>Year</th>
+              <th>Duration</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="videosTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer"></footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play Video - VLMS</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav id="navbar" class="navbar"></nav>
+
+  <main class="container">
+    <div style="display:flex; gap:0.75rem; flex-wrap:wrap; margin-bottom:1rem;">
+      <a id="backToDetailsBtn" href="/dashboard.html" class="btn btn-secondary btn-sm">&larr; Back</a>
+    </div>
+
+    <div id="playerMessage" class="alert hidden" role="alert"></div>
+
+    <section id="playerSection" class="panel hidden">
+      <div class="player-frame">
+        <video id="videoPlayer" controls preload="metadata" playsinline></video>
+      </div>
+      <div>
+        <h1 id="playerTitle" style="margin:0 0 0.35rem; font-size:1.4rem;"></h1>
+        <p id="playerMeta" class="auth-subtitle" style="margin:0;"></p>
+      </div>
+      <p id="playerDescription" style="margin:0.85rem 0 0; color:var(--text-muted);"></p>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer"></footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/player.js"></script>
+</body>
+</html>

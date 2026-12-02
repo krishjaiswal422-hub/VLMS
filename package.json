@@ -1,0 +1,26 @@
+{
+  "name": "vlms",
+  "version": "1.0.0",
+  "description": "Video Library Management System (VLMS) - College Software Engineering Mini-Project",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "seed": "node backend/db/seed.js",
+    "unblock": "node backend/scripts/unblock.js"
+  },
+  "keywords": [
+    "vlms",
+    "video-library",
+    "express",
+    "sqlite",
+    "better-sqlite3"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^13.2.0",
+    "express": "^4.21.1",
+    "express-session": "^1.18.1",
+    "multer": "^2.5.0"
+  }
+}

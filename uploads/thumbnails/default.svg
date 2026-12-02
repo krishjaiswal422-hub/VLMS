@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="540" cy="70" r="90" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="90" cy="310" r="110" fill="rgba(255,255,255,0.06)"/>
+  <rect x="36" y="34" width="150" height="30" rx="15" fill="rgba(255,255,255,0.18)"/>
+  <text x="111" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.2">VLMS</text>
+  <circle cx="320" cy="165" r="42" fill="rgba(255,255,255,0.22)"/>
+  <polygon points="308,145 308,185 344,165" fill="#ffffff"/>
+  <text x="320" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Video Library Item</text>
+  <text x="320" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.78)" text-anchor="middle">VLMS Digital Catalogue</text>
+</svg>

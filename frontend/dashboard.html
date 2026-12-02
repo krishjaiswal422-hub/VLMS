@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Main Menu - VLMS</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav id="navbar" class="navbar"></nav>
+
+  <main class="container">
+    <header class="page-header">
+      <div>
+        <h1>Main Menu</h1>
+        <p id="welcomeText" class="auth-subtitle" style="margin:0;">Loading your library dashboard...</p>
+      </div>
+    </header>
+
+    <section>
+      <div class="page-header" style="margin-bottom: 1rem;">
+        <h2 style="margin:0; font-size:1.3rem;">Video Catalogue</h2>
+      </div>
+      <div id="dashboardMessage" class="alert hidden" role="alert"></div>
+      <div id="dashboardVideos" class="video-grid"></div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer"></footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
